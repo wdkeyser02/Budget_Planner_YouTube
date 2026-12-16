@@ -1,10 +1,6 @@
 /* Spring Boot Tutorial */
 /* Budget Planner */
 
-:root{
-    --justifyType: flex-end;
-}
-
 *, *:before, *:after {
     box-sizing: border-box;
     padding: 0;
@@ -19,6 +15,7 @@ body {
     color: black;
     font-family: Calibri, sans-serif;
     font-size: 1.2em;
+    overflow: hidden;
 }
 
 menu, header, footer, main, span {
@@ -29,55 +26,46 @@ menu, header, footer, main, span {
     height: 100vh;
     width: 100vw;
     display: grid;
-    grid-template-columns: 1fr 9fr;
     grid-template-rows: min-content auto min-content;
     background-color: #FFFFFF;
 }
 
 header {
-    grid-column: 1/3;
-    grid-row: 1/2;
+    grid-area: 1/1/2/3;
     display: flex;
     justify-content: space-between;
-    background-color: lightgreen;
-}
-
-menu {
-    grid-column: 1/2;
-    grid-row: 2/3;
-    background-color: #F1F1F1;
-    border: 1px solid black;
+    background-color: lightblue;
 }
 
 main {
-    grid-column: 2/3;
-    grid-row: 2/3;
-    display: grid;
-    place-items: center;
-    background-color: #F1F1F1;
-    border: 1px solid black;
+    grid-area: 2/1/2/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
 }
 
 footer {
-    grid-column: 1/3;
-    grid-row: 3/4;
-    background-color: lightgreen;
+    grid-area: 3/1/4/3;
+    display: flex;
+    justify-content: space-between;
+    background-color: lightblue;
 }
 
 .wrapper {
-    min-width: 400px;
-    min-height: 100px;
+    width: 500px;
+    height: 200px;
     align-content: center;
     text-align: center;
     border: 3px solid blue;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 
 .nav-bar{
     width: 50%;
     padding-top:.5rem;
     display:flex;
-    justify-content: var(--justifyType);
+    justify-content: flex-end;
 }
 
 ul{
