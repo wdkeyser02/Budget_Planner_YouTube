@@ -1,3 +1,16 @@
 spring:
   application:
     name: Budget_Planner_YouTube
+  datasource:
+    url: jdbc:mysql://192.168.129.108:3306/database
+    username: ${BUDGET_PLANNER_MYSQL_USER}
+    password: ${BUDGET_PLANNER_MYSQL_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: true
+
+server:
+  port: 8090
+

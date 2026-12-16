@@ -1,0 +1,95 @@
+/* Spring Boot Tutorial */
+/* Budget Planner */
+
+:root{
+    --justifyType: flex-end;
+}
+
+*, *:before, *:after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    color: black;
+    font-size: 1.2em;
+}
+
+menu, header, footer, main, span {
+    padding: 10px;
+}
+
+.grid-wrapper {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 1fr 9fr;
+    grid-template-rows: min-content auto min-content;
+    background-color: #FFFFFF;
+}
+
+header {
+    grid-column: 1/3;
+    grid-row: 1/2;
+    display: flex;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    border: 1px solid black;
+}
+
+menu {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: #F1F1F1;
+    border: 1px solid black;
+}
+
+main {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    display: grid;
+    place-items: center;
+    background-color: #F1F1F1;
+    border: 1px solid black;
+}
+
+footer {
+    grid-column: 1/3;
+    grid-row: 3/4;
+    background-color: #FFFFFF;
+    border: 1px solid black;
+}
+
+.wrapper {
+    min-width: 400px;
+    min-height: 100px;
+    align-content: center;
+    text-align: center;
+    border: 2px solid blue;
+    border-radius: 10px;
+}
+
+.nav-bar{
+    width: 50%;
+    padding-top:.5rem;
+    display:flex;
+    justify-content: var(--justifyType);
+}
+
+ul{
+    list-style-type:none;
+    width:100%;
+}
+
+li{
+    padding: .2rem .5rem;
+}
+
+a{
+    text-decoration:none;
+}
